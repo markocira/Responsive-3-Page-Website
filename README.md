@@ -2,7 +2,7 @@ Built a responsive three-page website using HTML and CSS to practice multi-page 
 
 #### Live link
 
-https://markocira42-cmd.github.io/Responsive-3-Page-Website/
+https://markocira.github.io/Responsive-3-Page-Website/
 
 #### Desktop View
 ![Desktop View](./screenshots/desktop-view.png)
