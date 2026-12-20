@@ -355,6 +355,7 @@ aside > form > input[type="email"] {
 	padding-left: 5px;
 	margin-bottom: 13px;
 	margin-top: 10px;
+	resize: vertical;
 }
 
 .services-container aside > form > input[type="text"]:focus,
